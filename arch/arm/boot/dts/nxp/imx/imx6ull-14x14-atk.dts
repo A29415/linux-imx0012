@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: GPL-2.0
+//
+// Copyright (C) 2015 Freescale Semiconductor, Inc.
+
+/dts-v1/;
+
+#include "imx6ull.dtsi"
+#include "imx6ull-14x14-atk.dtsi"
+
+/ {
+	model = "ATK i.MX6ULL ALPHA Board";
+	compatible = "atk,imx6ull-14x14-atk", "fsl,imx6ull";
+};
